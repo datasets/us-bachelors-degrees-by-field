@@ -1,7 +1,7 @@
 {
   "name": "us-bachelors-degrees-by-field",
   "title": "US bachelor's degrees by field of study",
-  "description": "How many bachelor's degrees US colleges awarded in each field of study, 1970-71 to 2021-22, from the NCES. Education fell from one degree in five to one in 23; health rose from 3% to 13%, computer science from 0.3% to 5%; business is the largest field.",
+  "description": "Education fell from one US bachelor's degree in five to one in 23 between 1970-71 and 2021-22; health rose from 3% to 13% and computer science from 0.3% to 5%, and business is the largest field. How many bachelor's degrees US colleges awarded in each field of study each year, from the NCES.",
   "keywords": [
     "bachelors degrees by field",
     "college majors",
@@ -112,10 +112,7 @@
         ],
         "mark": {
           "type": "line",
-          "strokeWidth": 2,
-          "point": {
-            "size": 16
-          }
+          "strokeWidth": 2
         },
         "encoding": {
           "x": {
