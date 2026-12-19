@@ -1,0 +1,181 @@
+{
+  "name": "us-bachelors-degrees-by-field",
+  "title": "US bachelor's degrees by field of study",
+  "description": "How many bachelor's degrees US colleges awarded in each field of study, 1970-71 to 2021-22, from the NCES. Education fell from one degree in five to one in 23; health rose from 3% to 13%, computer science from 0.3% to 5%; business is the largest field.",
+  "keywords": [
+    "bachelors degrees by field",
+    "college majors",
+    "us higher education",
+    "nces digest",
+    "degrees conferred",
+    "fields of study"
+  ],
+  "licenses": [
+    {
+      "name": "US-PD",
+      "title": "Public domain: a work of the US Department of Education, National Center for Education Statistics.",
+      "path": "https://www.usa.gov/government-works"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NCES, Digest of Education Statistics 2023, Table 322.10: Bachelor's degrees conferred by postsecondary institutions, by field of study",
+      "path": "https://nces.ed.gov/programs/digest/d23/tables/dt23_322.10.asp"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "status": "enriched",
+  "resources": [
+    {
+      "path": "data/us-bachelors-degrees-by-field.csv",
+      "name": "degrees",
+      "title": "Bachelor's degrees conferred by field of study and academic year, 1970-71 to 2021-22",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "field",
+          "academic_year"
+        ],
+        "fields": [
+          {
+            "name": "academic_year",
+            "type": "string",
+            "description": "Academic year, e.g. 2021-22 (selected years before 2012-13)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year the academic year ends."
+          },
+          {
+            "name": "field",
+            "type": "string",
+            "description": "Field of study (NCES classification; 'Total' is all fields)."
+          },
+          {
+            "name": "degrees",
+            "type": "integer",
+            "description": "Bachelor's degrees conferred."
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Share of all bachelor's degrees that year, percent (computed here).",
+            "unit": "percent"
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "shares",
+      "title": "Education fell from one bachelor's degree in five to one in 23; health and computing soared",
+      "description": "Share of US bachelor's degrees in five fields, 1970-71 to 2021-22 (selected years; NCES Digest table 322.10).",
+      "resources": [
+        "degrees"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": {
+              "field": "field",
+              "oneOf": [
+                "Education",
+                "Business",
+                "Health professions and related programs",
+                "Computer and information sciences and support services",
+                "Social sciences and history"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(datum.share_pct)",
+            "as": "s"
+          },
+          {
+            "calculate": "toNumber(datum.year)",
+            "as": "y"
+          },
+          {
+            "calculate": "{'Health professions and related programs':'Health','Computer and information sciences and support services':'Computer science','Social sciences and history':'Social sciences and history','Education':'Education','Business':'Business'}[datum.field]",
+            "as": "label"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2,
+          "point": {
+            "size": 16
+          }
+        },
+        "encoding": {
+          "x": {
+            "field": "y",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d"
+            },
+            "scale": {
+              "zero": false
+            }
+          },
+          "y": {
+            "field": "s",
+            "type": "quantitative",
+            "title": "Share of bachelor's degrees (%)"
+          },
+          "color": {
+            "field": "label",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Business",
+              "Health",
+              "Social sciences and history",
+              "Computer science",
+              "Education"
+            ],
+            "scale": {
+              "range": [
+                "#111827",
+                "#2563eb",
+                "#9ca3af",
+                "#7c3aed",
+                "#b91c1c"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "label",
+              "title": "Field"
+            },
+            {
+              "field": "academic_year",
+              "title": "Year"
+            },
+            {
+              "field": "s",
+              "title": "%",
+              "format": ".1f"
+            },
+            {
+              "field": "degrees",
+              "title": "Degrees"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

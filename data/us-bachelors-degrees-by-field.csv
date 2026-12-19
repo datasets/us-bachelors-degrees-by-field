@@ -1,0 +1,613 @@
+academic_year,year,field,degrees,share_pct
+1970-71,1971,Agriculture and natural resources,12674,1.51
+1975-76,1976,Agriculture and natural resources,19402,2.10
+1980-81,1981,Agriculture and natural resources,21886,2.34
+1985-86,1986,Agriculture and natural resources,17191,1.74
+1990-91,1991,Agriculture and natural resources,13363,1.22
+1995-96,1996,Agriculture and natural resources,21757,1.87
+2000-01,2001,Agriculture and natural resources,23766,1.91
+2005-06,2006,Agriculture and natural resources,23497,1.58
+2012-13,2013,Agriculture and natural resources,34304,1.86
+2013-14,2014,Agriculture and natural resources,35953,1.92
+2014-15,2015,Agriculture and natural resources,37028,1.95
+2015-16,2016,Agriculture and natural resources,37827,1.97
+2016-17,2017,Agriculture and natural resources,38782,1.98
+2017-18,2018,Agriculture and natural resources,40334,2.04
+2018-19,2019,Agriculture and natural resources,41373,2.06
+2019-20,2020,Agriculture and natural resources,41858,2.05
+2020-21,2021,Agriculture and natural resources,41921,2.03
+2021-22,2022,Agriculture and natural resources,40675,2.02
+1970-71,1971,Architecture and related services,5570,0.66
+1975-76,1976,Architecture and related services,9146,0.99
+1980-81,1981,Architecture and related services,9455,1.01
+1985-86,1986,Architecture and related services,9119,0.92
+1990-91,1991,Architecture and related services,9781,0.89
+1995-96,1996,Architecture and related services,8352,0.72
+2000-01,2001,Architecture and related services,8480,0.68
+2005-06,2006,Architecture and related services,9515,0.64
+2012-13,2013,Architecture and related services,9757,0.53
+2013-14,2014,Architecture and related services,9149,0.49
+2014-15,2015,Architecture and related services,9090,0.48
+2015-16,2016,Architecture and related services,8825,0.46
+2016-17,2017,Architecture and related services,8579,0.44
+2017-18,2018,Architecture and related services,8464,0.43
+2018-19,2019,Architecture and related services,8806,0.44
+2019-20,2020,Architecture and related services,9045,0.44
+2020-21,2021,Architecture and related services,9296,0.45
+2021-22,2022,Architecture and related services,9462,0.47
+1970-71,1971,"Area, ethnic, cultural, gender, and group studies",2579,0.31
+1975-76,1976,"Area, ethnic, cultural, gender, and group studies",3577,0.39
+1980-81,1981,"Area, ethnic, cultural, gender, and group studies",2887,0.31
+1985-86,1986,"Area, ethnic, cultural, gender, and group studies",3021,0.31
+1990-91,1991,"Area, ethnic, cultural, gender, and group studies",4776,0.44
+1995-96,1996,"Area, ethnic, cultural, gender, and group studies",5633,0.48
+2000-01,2001,"Area, ethnic, cultural, gender, and group studies",6160,0.50
+2005-06,2006,"Area, ethnic, cultural, gender, and group studies",7878,0.53
+2012-13,2013,"Area, ethnic, cultural, gender, and group studies",8850,0.48
+2013-14,2014,"Area, ethnic, cultural, gender, and group studies",8275,0.44
+2014-15,2015,"Area, ethnic, cultural, gender, and group studies",7783,0.41
+2015-16,2016,"Area, ethnic, cultural, gender, and group studies",7840,0.41
+2016-17,2017,"Area, ethnic, cultural, gender, and group studies",7720,0.39
+2017-18,2018,"Area, ethnic, cultural, gender, and group studies",7717,0.39
+2018-19,2019,"Area, ethnic, cultural, gender, and group studies",7733,0.38
+2019-20,2020,"Area, ethnic, cultural, gender, and group studies",7771,0.38
+2020-21,2021,"Area, ethnic, cultural, gender, and group studies",7390,0.36
+2021-22,2022,"Area, ethnic, cultural, gender, and group studies",6658,0.33
+1970-71,1971,Biological and biomedical sciences,35705,4.25
+1975-76,1976,Biological and biomedical sciences,54154,5.85
+1980-81,1981,Biological and biomedical sciences,43078,4.61
+1985-86,1986,Biological and biomedical sciences,38395,3.89
+1990-91,1991,Biological and biomedical sciences,39482,3.61
+1995-96,1996,Biological and biomedical sciences,61014,5.24
+2000-01,2001,Biological and biomedical sciences,60576,4.87
+2005-06,2006,Biological and biomedical sciences,70602,4.75
+2012-13,2013,Biological and biomedical sciences,100397,5.46
+2013-14,2014,Biological and biomedical sciences,104657,5.60
+2014-15,2015,Biological and biomedical sciences,109904,5.80
+2015-16,2016,Biological and biomedical sciences,113794,5.92
+2016-17,2017,Biological and biomedical sciences,116768,5.97
+2017-18,2018,Biological and biomedical sciences,118661,5.99
+2018-19,2019,Biological and biomedical sciences,121233,6.02
+2019-20,2020,Biological and biomedical sciences,126616,6.21
+2020-21,2021,Biological and biomedical sciences,131515,6.36
+2021-22,2022,Biological and biomedical sciences,131462,6.52
+1970-71,1971,Business,115396,13.74
+1975-76,1976,Business,143171,15.47
+1980-81,1981,Business,200521,21.44
+1985-86,1986,Business,236700,23.96
+1990-91,1991,Business,249165,22.76
+1995-96,1996,Business,226623,19.46
+2000-01,2001,Business,263515,21.18
+2005-06,2006,Business,318043,21.42
+2012-13,2013,Business,360887,19.61
+2013-14,2014,Business,358132,19.15
+2014-15,2015,Business,363741,19.20
+2015-16,2016,Business,371690,19.35
+2016-17,2017,Business,381109,19.48
+2017-18,2018,Business,386240,19.50
+2018-19,2019,Business,390490,19.40
+2019-20,2020,Business,387881,19.03
+2020-21,2021,Business,391352,18.94
+2021-22,2022,Business,375418,18.63
+1970-71,1971,"Communication, journalism, and related programs",10324,1.23
+1975-76,1976,"Communication, journalism, and related programs",20045,2.17
+1980-81,1981,"Communication, journalism, and related programs",29428,3.15
+1985-86,1986,"Communication, journalism, and related programs",41666,4.22
+1990-91,1991,"Communication, journalism, and related programs",51650,4.72
+1995-96,1996,"Communication, journalism, and related programs",47320,4.06
+2000-01,2001,"Communication, journalism, and related programs",58013,4.66
+2005-06,2006,"Communication, journalism, and related programs",73658,4.96
+2012-13,2013,"Communication, journalism, and related programs",84818,4.61
+2013-14,2014,"Communication, journalism, and related programs",87612,4.68
+2014-15,2015,"Communication, journalism, and related programs",90658,4.78
+2015-16,2016,"Communication, journalism, and related programs",92551,4.82
+2016-17,2017,"Communication, journalism, and related programs",93794,4.79
+2017-18,2018,"Communication, journalism, and related programs",92289,4.66
+2018-19,2019,"Communication, journalism, and related programs",92528,4.60
+2019-20,2020,"Communication, journalism, and related programs",91763,4.50
+2020-21,2021,"Communication, journalism, and related programs",90761,4.39
+2021-22,2022,"Communication, journalism, and related programs",86043,4.27
+1970-71,1971,Communications technologies,478,0.06
+1975-76,1976,Communications technologies,1237,0.13
+1980-81,1981,Communications technologies,1854,0.20
+1985-86,1986,Communications technologies,1479,0.15
+1990-91,1991,Communications technologies,1397,0.13
+1995-96,1996,Communications technologies,853,0.07
+2000-01,2001,Communications technologies,1178,0.09
+2005-06,2006,Communications technologies,2987,0.20
+2012-13,2013,Communications technologies,4987,0.27
+2013-14,2014,Communications technologies,4991,0.27
+2014-15,2015,Communications technologies,5135,0.27
+2015-16,2016,Communications technologies,4824,0.25
+2016-17,2017,Communications technologies,4615,0.24
+2017-18,2018,Communications technologies,4231,0.21
+2018-19,2019,Communications technologies,4444,0.22
+2019-20,2020,Communications technologies,4424,0.22
+2020-21,2021,Communications technologies,4556,0.22
+2021-22,2022,Communications technologies,4851,0.24
+1970-71,1971,Computer and information sciences and support services,2388,0.28
+1975-76,1976,Computer and information sciences and support services,5652,0.61
+1980-81,1981,Computer and information sciences and support services,15121,1.62
+1985-86,1986,Computer and information sciences and support services,42337,4.29
+1990-91,1991,Computer and information sciences and support services,25159,2.30
+1995-96,1996,Computer and information sciences and support services,24506,2.10
+2000-01,2001,Computer and information sciences and support services,44142,3.55
+2005-06,2006,Computer and information sciences and support services,47702,3.21
+2012-13,2013,Computer and information sciences and support services,50961,2.77
+2013-14,2014,Computer and information sciences and support services,55271,2.96
+2014-15,2015,Computer and information sciences and support services,59586,3.14
+2015-16,2016,Computer and information sciences and support services,64402,3.35
+2016-17,2017,Computer and information sciences and support services,71416,3.65
+2017-18,2018,Computer and information sciences and support services,79597,4.02
+2018-19,2019,Computer and information sciences and support services,88638,4.40
+2019-20,2020,Computer and information sciences and support services,97054,4.76
+2020-21,2021,Computer and information sciences and support services,104883,5.08
+2021-22,2022,Computer and information sciences and support services,108503,5.38
+1970-71,1971,Education,176307,21.00
+1975-76,1976,Education,154437,16.68
+1980-81,1981,Education,108074,11.56
+1985-86,1986,Education,87147,8.82
+1990-91,1991,Education,110807,10.12
+1995-96,1996,Education,105384,9.05
+2000-01,2001,Education,105458,8.48
+2005-06,2006,Education,107235,7.22
+2012-13,2013,Education,104698,5.69
+2013-14,2014,Education,98838,5.29
+2014-15,2015,Education,91596,4.83
+2015-16,2016,Education,87221,4.54
+2016-17,2017,Education,85130,4.35
+2017-18,2018,Education,82599,4.17
+2018-19,2019,Education,83952,4.17
+2019-20,2020,Education,85052,4.17
+2020-21,2021,Education,89477,4.33
+2021-22,2022,Education,89410,4.44
+1970-71,1971,Engineering,45034,5.36
+1975-76,1976,Engineering,38733,4.18
+1980-81,1981,Engineering,63642,6.81
+1985-86,1986,Engineering,77391,7.83
+1990-91,1991,Engineering,62448,5.71
+1995-96,1996,Engineering,62168,5.34
+2000-01,2001,Engineering,58209,4.68
+2005-06,2006,Engineering,66841,4.50
+2012-13,2013,Engineering,85987,4.67
+2013-14,2014,Engineering,92169,4.93
+2014-15,2015,Engineering,97852,5.16
+2015-16,2016,Engineering,106789,5.56
+2016-17,2017,Engineering,115671,5.91
+2017-18,2018,Engineering,121953,6.16
+2018-19,2019,Engineering,126692,6.29
+2019-20,2020,Engineering,128337,6.30
+2020-21,2021,Engineering,126042,6.10
+2021-22,2022,Engineering,123017,6.10
+1970-71,1971,Engineering technologies,5148,0.61
+1975-76,1976,Engineering technologies,7943,0.86
+1980-81,1981,Engineering technologies,11713,1.25
+1985-86,1986,Engineering technologies,19731,2.00
+1990-91,1991,Engineering technologies,17303,1.58
+1995-96,1996,Engineering technologies,15829,1.36
+2000-01,2001,Engineering technologies,14660,1.18
+2005-06,2006,Engineering technologies,14565,0.98
+2012-13,2013,Engineering technologies,17010,0.92
+2013-14,2014,Engineering technologies,16807,0.90
+2014-15,2015,Engineering technologies,17253,0.91
+2015-16,2016,Engineering technologies,17159,0.89
+2016-17,2017,Engineering technologies,18119,0.93
+2017-18,2018,Engineering technologies,18728,0.95
+2018-19,2019,Engineering technologies,19620,0.97
+2019-20,2020,Engineering technologies,19788,0.97
+2020-21,2021,Engineering technologies,19004,0.92
+2021-22,2022,Engineering technologies,18405,0.91
+1970-71,1971,English language and literature/letters,63914,7.61
+1975-76,1976,English language and literature/letters,41452,4.48
+1980-81,1981,English language and literature/letters,31922,3.41
+1985-86,1986,English language and literature/letters,34083,3.45
+1990-91,1991,English language and literature/letters,51064,4.67
+1995-96,1996,English language and literature/letters,49928,4.29
+2000-01,2001,English language and literature/letters,50569,4.06
+2005-06,2006,English language and literature/letters,55094,3.71
+2012-13,2013,English language and literature/letters,52401,2.85
+2013-14,2014,English language and literature/letters,50464,2.70
+2014-15,2015,English language and literature/letters,45851,2.42
+2015-16,2016,English language and literature/letters,42797,2.23
+2016-17,2017,English language and literature/letters,41314,2.11
+2017-18,2018,English language and literature/letters,40002,2.02
+2018-19,2019,English language and literature/letters,39344,1.95
+2019-20,2020,English language and literature/letters,38049,1.87
+2020-21,2021,English language and literature/letters,35764,1.73
+2021-22,2022,English language and literature/letters,33429,1.66
+1970-71,1971,Family and consumer sciences/human sciences,11167,1.33
+1975-76,1976,Family and consumer sciences/human sciences,17409,1.88
+1980-81,1981,Family and consumer sciences/human sciences,18370,1.96
+1985-86,1986,Family and consumer sciences/human sciences,13847,1.40
+1990-91,1991,Family and consumer sciences/human sciences,13920,1.27
+1995-96,1996,Family and consumer sciences/human sciences,14353,1.23
+2000-01,2001,Family and consumer sciences/human sciences,16421,1.32
+2005-06,2006,Family and consumer sciences/human sciences,20775,1.40
+2012-13,2013,Family and consumer sciences/human sciences,23930,1.30
+2013-14,2014,Family and consumer sciences/human sciences,24689,1.32
+2014-15,2015,Family and consumer sciences/human sciences,24584,1.30
+2015-16,2016,Family and consumer sciences/human sciences,25389,1.32
+2016-17,2017,Family and consumer sciences/human sciences,25080,1.28
+2017-18,2018,Family and consumer sciences/human sciences,24357,1.23
+2018-19,2019,Family and consumer sciences/human sciences,23956,1.19
+2019-20,2020,Family and consumer sciences/human sciences,23248,1.14
+2020-21,2021,Family and consumer sciences/human sciences,22319,1.08
+2021-22,2022,Family and consumer sciences/human sciences,20630,1.02
+1970-71,1971,"Foreign languages, literatures, and linguistics",20988,2.50
+1975-76,1976,"Foreign languages, literatures, and linguistics",17068,1.84
+1980-81,1981,"Foreign languages, literatures, and linguistics",11638,1.24
+1985-86,1986,"Foreign languages, literatures, and linguistics",11550,1.17
+1990-91,1991,"Foreign languages, literatures, and linguistics",13937,1.27
+1995-96,1996,"Foreign languages, literatures, and linguistics",14832,1.27
+2000-01,2001,"Foreign languages, literatures, and linguistics",16128,1.30
+2005-06,2006,"Foreign languages, literatures, and linguistics",19393,1.31
+2012-13,2013,"Foreign languages, literatures, and linguistics",21647,1.18
+2013-14,2014,"Foreign languages, literatures, and linguistics",20332,1.09
+2014-15,2015,"Foreign languages, literatures, and linguistics",19493,1.03
+2015-16,2016,"Foreign languages, literatures, and linguistics",18436,0.96
+2016-17,2017,"Foreign languages, literatures, and linguistics",17643,0.90
+2017-18,2018,"Foreign languages, literatures, and linguistics",16957,0.86
+2018-19,2019,"Foreign languages, literatures, and linguistics",16605,0.82
+2019-20,2020,"Foreign languages, literatures, and linguistics",16309,0.80
+2020-21,2021,"Foreign languages, literatures, and linguistics",15514,0.75
+2021-22,2022,"Foreign languages, literatures, and linguistics",13912,0.69
+1970-71,1971,Health professions and related programs,25221,3.00
+1975-76,1976,Health professions and related programs,53885,5.82
+1980-81,1981,Health professions and related programs,63665,6.81
+1985-86,1986,Health professions and related programs,64941,6.57
+1990-91,1991,Health professions and related programs,59636,5.45
+1995-96,1996,Health professions and related programs,85755,7.36
+2000-01,2001,Health professions and related programs,75537,6.07
+2005-06,2006,Health professions and related programs,91528,6.16
+2012-13,2013,Health professions and related programs,180437,9.80
+2013-14,2014,Health professions and related programs,197949,10.58
+2014-15,2015,Health professions and related programs,215478,11.37
+2015-16,2016,Health professions and related programs,228075,11.87
+2016-17,2017,Health professions and related programs,236931,12.11
+2017-18,2018,Health professions and related programs,243876,12.31
+2018-19,2019,Health professions and related programs,250650,12.45
+2019-20,2020,Health professions and related programs,257327,12.62
+2020-21,2021,Health professions and related programs,267993,12.97
+2021-22,2022,Health professions and related programs,263765,13.09
+1970-71,1971,"Homeland security, law enforcement, and firefighting",2045,0.24
+1975-76,1976,"Homeland security, law enforcement, and firefighting",12507,1.35
+1980-81,1981,"Homeland security, law enforcement, and firefighting",13707,1.47
+1985-86,1986,"Homeland security, law enforcement, and firefighting",12704,1.29
+1990-91,1991,"Homeland security, law enforcement, and firefighting",16806,1.54
+1995-96,1996,"Homeland security, law enforcement, and firefighting",24810,2.13
+2000-01,2001,"Homeland security, law enforcement, and firefighting",25211,2.03
+2005-06,2006,"Homeland security, law enforcement, and firefighting",35319,2.38
+2012-13,2013,"Homeland security, law enforcement, and firefighting",60264,3.27
+2013-14,2014,"Homeland security, law enforcement, and firefighting",62416,3.34
+2014-15,2015,"Homeland security, law enforcement, and firefighting",62723,3.31
+2015-16,2016,"Homeland security, law enforcement, and firefighting",61159,3.18
+2016-17,2017,"Homeland security, law enforcement, and firefighting",59553,3.04
+2017-18,2018,"Homeland security, law enforcement, and firefighting",58121,2.93
+2018-19,2019,"Homeland security, law enforcement, and firefighting",57333,2.85
+2019-20,2020,"Homeland security, law enforcement, and firefighting",57044,2.80
+2020-21,2021,"Homeland security, law enforcement, and firefighting",58006,2.81
+2021-22,2022,"Homeland security, law enforcement, and firefighting",56901,2.82
+1970-71,1971,Legal professions and studies,545,0.06
+1975-76,1976,Legal professions and studies,531,0.06
+1980-81,1981,Legal professions and studies,776,0.08
+1985-86,1986,Legal professions and studies,1223,0.12
+1990-91,1991,Legal professions and studies,1827,0.17
+1995-96,1996,Legal professions and studies,2123,0.18
+2000-01,2001,Legal professions and studies,1991,0.16
+2005-06,2006,Legal professions and studies,3302,0.22
+2012-13,2013,Legal professions and studies,4425,0.24
+2013-14,2014,Legal professions and studies,4513,0.24
+2014-15,2015,Legal professions and studies,4420,0.23
+2015-16,2016,Legal professions and studies,4243,0.22
+2016-17,2017,Legal professions and studies,4272,0.22
+2017-18,2018,Legal professions and studies,4242,0.21
+2018-19,2019,Legal professions and studies,4235,0.21
+2019-20,2020,Legal professions and studies,4262,0.21
+2020-21,2021,Legal professions and studies,4585,0.22
+2021-22,2022,Legal professions and studies,4444,0.22
+1970-71,1971,"Liberal arts and sciences, general studies, and humanities",7481,0.89
+1975-76,1976,"Liberal arts and sciences, general studies, and humanities",18855,2.04
+1980-81,1981,"Liberal arts and sciences, general studies, and humanities",21643,2.31
+1985-86,1986,"Liberal arts and sciences, general studies, and humanities",21336,2.16
+1990-91,1991,"Liberal arts and sciences, general studies, and humanities",30526,2.79
+1995-96,1996,"Liberal arts and sciences, general studies, and humanities",33997,2.92
+2000-01,2001,"Liberal arts and sciences, general studies, and humanities",37962,3.05
+2005-06,2006,"Liberal arts and sciences, general studies, and humanities",44898,3.02
+2012-13,2013,"Liberal arts and sciences, general studies, and humanities",46790,2.54
+2013-14,2014,"Liberal arts and sciences, general studies, and humanities",45281,2.42
+2014-15,2015,"Liberal arts and sciences, general studies, and humanities",43649,2.30
+2015-16,2016,"Liberal arts and sciences, general studies, and humanities",43669,2.27
+2016-17,2017,"Liberal arts and sciences, general studies, and humanities",44103,2.25
+2017-18,2018,"Liberal arts and sciences, general studies, and humanities",44262,2.23
+2018-19,2019,"Liberal arts and sciences, general studies, and humanities",44222,2.20
+2019-20,2020,"Liberal arts and sciences, general studies, and humanities",42922,2.11
+2020-21,2021,"Liberal arts and sciences, general studies, and humanities",41827,2.02
+2021-22,2022,"Liberal arts and sciences, general studies, and humanities",37887,1.88
+1970-71,1971,Library science,1013,0.12
+1975-76,1976,Library science,843,0.09
+1980-81,1981,Library science,375,0.04
+1985-86,1986,Library science,155,0.02
+1990-91,1991,Library science,90,0.01
+1995-96,1996,Library science,58,0.00
+2000-01,2001,Library science,52,0.00
+2005-06,2006,Library science,76,0.01
+2012-13,2013,Library science,102,0.01
+2013-14,2014,Library science,127,0.01
+2014-15,2015,Library science,99,0.01
+2015-16,2016,Library science,85,0.00
+2016-17,2017,Library science,99,0.01
+2017-18,2018,Library science,81,0.00
+2018-19,2019,Library science,99,0.00
+2019-20,2020,Library science,118,0.01
+2020-21,2021,Library science,119,0.01
+2021-22,2022,Library science,135,0.01
+1970-71,1971,Mathematics and statistics,24801,2.95
+1975-76,1976,Mathematics and statistics,15984,1.73
+1980-81,1981,Mathematics and statistics,11078,1.18
+1985-86,1986,Mathematics and statistics,16122,1.63
+1990-91,1991,Mathematics and statistics,14393,1.31
+1995-96,1996,Mathematics and statistics,12713,1.09
+2000-01,2001,Mathematics and statistics,11171,0.90
+2005-06,2006,Mathematics and statistics,14760,0.99
+2012-13,2013,Mathematics and statistics,20449,1.11
+2013-14,2014,Mathematics and statistics,20987,1.12
+2014-15,2015,Mathematics and statistics,21854,1.15
+2015-16,2016,Mathematics and statistics,22778,1.19
+2016-17,2017,Mathematics and statistics,24075,1.23
+2017-18,2018,Mathematics and statistics,25253,1.27
+2018-19,2019,Mathematics and statistics,26155,1.30
+2019-20,2020,Mathematics and statistics,27227,1.34
+2020-21,2021,Mathematics and statistics,27106,1.31
+2021-22,2022,Mathematics and statistics,26212,1.30
+1970-71,1971,Military technologies and applied sciences,357,0.04
+1975-76,1976,Military technologies and applied sciences,952,0.10
+1980-81,1981,Military technologies and applied sciences,42,0.00
+1985-86,1986,Military technologies and applied sciences,255,0.03
+1990-91,1991,Military technologies and applied sciences,183,0.02
+1995-96,1996,Military technologies and applied sciences,7,0.00
+2000-01,2001,Military technologies and applied sciences,21,0.00
+2005-06,2006,Military technologies and applied sciences,33,0.00
+2012-13,2013,Military technologies and applied sciences,105,0.01
+2013-14,2014,Military technologies and applied sciences,185,0.01
+2014-15,2015,Military technologies and applied sciences,276,0.01
+2015-16,2016,Military technologies and applied sciences,358,0.02
+2016-17,2017,Military technologies and applied sciences,469,0.02
+2017-18,2018,Military technologies and applied sciences,655,0.03
+2018-19,2019,Military technologies and applied sciences,767,0.04
+2019-20,2020,Military technologies and applied sciences,1156,0.06
+2020-21,2021,Military technologies and applied sciences,1524,0.07
+2021-22,2022,Military technologies and applied sciences,1602,0.08
+1970-71,1971,Multi/interdisciplinary studies,6324,0.75
+1975-76,1976,Multi/interdisciplinary studies,13709,1.48
+1980-81,1981,Multi/interdisciplinary studies,12986,1.39
+1985-86,1986,Multi/interdisciplinary studies,13754,1.39
+1990-91,1991,Multi/interdisciplinary studies,17774,1.62
+1995-96,1996,Multi/interdisciplinary studies,26885,2.31
+2000-01,2001,Multi/interdisciplinary studies,26478,2.13
+2005-06,2006,Multi/interdisciplinary studies,30583,2.06
+2012-13,2013,Multi/interdisciplinary studies,47658,2.59
+2013-14,2014,Multi/interdisciplinary studies,48392,2.59
+2014-15,2015,Multi/interdisciplinary studies,47556,2.51
+2015-16,2016,Multi/interdisciplinary studies,48833,2.54
+2016-17,2017,Multi/interdisciplinary studies,49631,2.54
+2017-18,2018,Multi/interdisciplinary studies,51982,2.62
+2018-19,2019,Multi/interdisciplinary studies,53303,2.65
+2019-20,2020,Multi/interdisciplinary studies,55037,2.70
+2020-21,2021,Multi/interdisciplinary studies,54615,2.64
+2021-22,2022,Multi/interdisciplinary studies,52573,2.61
+1970-71,1971,Other and not classified,0,0.00
+1975-76,1976,Other and not classified,0,0.00
+1980-81,1981,Other and not classified,0,0.00
+1985-86,1986,Other and not classified,0,0.00
+1990-91,1991,Other and not classified,13258,1.21
+1995-96,1996,Other and not classified,1756,0.15
+2000-01,2001,Other and not classified,783,0.06
+2005-06,2006,Other and not classified,0,0.00
+2012-13,2013,Other and not classified,0,0.00
+2013-14,2014,Other and not classified,0,0.00
+2014-15,2015,Other and not classified,0,0.00
+2015-16,2016,Other and not classified,0,0.00
+2016-17,2017,Other and not classified,0,0.00
+2017-18,2018,Other and not classified,0,0.00
+2018-19,2019,Other and not classified,0,0.00
+2019-20,2020,Other and not classified,0,0.00
+2020-21,2021,Other and not classified,0,0.00
+2021-22,2022,Other and not classified,0,0.00
+1970-71,1971,"Parks, recreation, leisure, fitness, and kinesiology",1621,0.19
+1975-76,1976,"Parks, recreation, leisure, fitness, and kinesiology",5182,0.56
+1980-81,1981,"Parks, recreation, leisure, fitness, and kinesiology",5729,0.61
+1985-86,1986,"Parks, recreation, leisure, fitness, and kinesiology",4623,0.47
+1990-91,1991,"Parks, recreation, leisure, fitness, and kinesiology",4315,0.39
+1995-96,1996,"Parks, recreation, leisure, fitness, and kinesiology",12974,1.11
+2000-01,2001,"Parks, recreation, leisure, fitness, and kinesiology",17948,1.44
+2005-06,2006,"Parks, recreation, leisure, fitness, and kinesiology",25489,1.72
+2012-13,2013,"Parks, recreation, leisure, fitness, and kinesiology",42628,2.32
+2013-14,2014,"Parks, recreation, leisure, fitness, and kinesiology",46047,2.46
+2014-15,2015,"Parks, recreation, leisure, fitness, and kinesiology",49008,2.59
+2015-16,2016,"Parks, recreation, leisure, fitness, and kinesiology",50912,2.65
+2016-17,2017,"Parks, recreation, leisure, fitness, and kinesiology",53292,2.72
+2017-18,2018,"Parks, recreation, leisure, fitness, and kinesiology",53887,2.72
+2018-19,2019,"Parks, recreation, leisure, fitness, and kinesiology",53540,2.66
+2019-20,2020,"Parks, recreation, leisure, fitness, and kinesiology",53749,2.64
+2020-21,2021,"Parks, recreation, leisure, fitness, and kinesiology",54268,2.63
+2021-22,2022,"Parks, recreation, leisure, fitness, and kinesiology",52776,2.62
+1970-71,1971,Philosophy and religious studies,8149,0.97
+1975-76,1976,Philosophy and religious studies,8447,0.91
+1980-81,1981,Philosophy and religious studies,6776,0.72
+1985-86,1986,Philosophy and religious studies,6396,0.65
+1990-91,1991,Philosophy and religious studies,7423,0.68
+1995-96,1996,Philosophy and religious studies,7900,0.68
+2000-01,2001,Philosophy and religious studies,9442,0.76
+2005-06,2006,Philosophy and religious studies,12841,0.86
+2012-13,2013,Philosophy and religious studies,14338,0.78
+2013-14,2014,Philosophy and religious studies,13776,0.74
+2014-15,2015,Philosophy and religious studies,12925,0.68
+2015-16,2016,Philosophy and religious studies,12133,0.63
+2016-17,2017,Philosophy and religious studies,11740,0.60
+2017-18,2018,Philosophy and religious studies,11872,0.60
+2018-19,2019,Philosophy and religious studies,11981,0.60
+2019-20,2020,Philosophy and religious studies,11898,0.58
+2020-21,2021,Philosophy and religious studies,11989,0.58
+2021-22,2022,Philosophy and religious studies,11230,0.56
+1970-71,1971,Physical sciences and science technologies,21410,2.55
+1975-76,1976,Physical sciences and science technologies,21458,2.32
+1980-81,1981,Physical sciences and science technologies,23936,2.56
+1985-86,1986,Physical sciences and science technologies,21711,2.20
+1990-91,1991,Physical sciences and science technologies,16334,1.49
+1995-96,1996,Physical sciences and science technologies,19716,1.69
+2000-01,2001,Physical sciences and science technologies,18025,1.45
+2005-06,2006,Physical sciences and science technologies,20521,1.38
+2012-13,2013,Physical sciences and science technologies,28053,1.52
+2013-14,2014,Physical sciences and science technologies,29307,1.57
+2014-15,2015,Physical sciences and science technologies,30042,1.59
+2015-16,2016,Physical sciences and science technologies,30483,1.59
+2016-17,2017,Physical sciences and science technologies,31272,1.60
+2017-18,2018,Physical sciences and science technologies,31542,1.59
+2018-19,2019,Physical sciences and science technologies,31155,1.55
+2019-20,2020,Physical sciences and science technologies,30743,1.51
+2020-21,2021,Physical sciences and science technologies,29236,1.41
+2021-22,2022,Physical sciences and science technologies,28301,1.40
+1970-71,1971,Precision production,0,0.00
+1975-76,1976,Precision production,0,0.00
+1980-81,1981,Precision production,0,0.00
+1985-86,1986,Precision production,2,0.00
+1990-91,1991,Precision production,2,0.00
+1995-96,1996,Precision production,12,0.00
+2000-01,2001,Precision production,31,0.00
+2005-06,2006,Precision production,55,0.00
+2012-13,2013,Precision production,36,0.00
+2013-14,2014,Precision production,37,0.00
+2014-15,2015,Precision production,48,0.00
+2015-16,2016,Precision production,51,0.00
+2016-17,2017,Precision production,32,0.00
+2017-18,2018,Precision production,45,0.00
+2018-19,2019,Precision production,47,0.00
+2019-20,2020,Precision production,39,0.00
+2020-21,2021,Precision production,28,0.00
+2021-22,2022,Precision production,12,0.00
+1970-71,1971,Psychology,38187,4.55
+1975-76,1976,Psychology,50278,5.43
+1980-81,1981,Psychology,41068,4.39
+1985-86,1986,Psychology,40628,4.11
+1990-91,1991,Psychology,58655,5.36
+1995-96,1996,Psychology,73416,6.30
+2000-01,2001,Psychology,73645,5.92
+2005-06,2006,Psychology,88132,5.93
+2012-13,2013,Psychology,114446,6.22
+2013-14,2014,Psychology,117312,6.27
+2014-15,2015,Psychology,117573,6.20
+2015-16,2016,Psychology,117447,6.11
+2016-17,2017,Psychology,116859,5.97
+2017-18,2018,Psychology,116436,5.88
+2018-19,2019,Psychology,116550,5.79
+2019-20,2020,Psychology,119989,5.89
+2020-21,2021,Psychology,126950,6.14
+2021-22,2022,Psychology,129609,6.43
+1970-71,1971,Public administration and social services,5466,0.65
+1975-76,1976,Public administration and social services,15440,1.67
+1980-81,1981,Public administration and social services,16707,1.79
+1985-86,1986,Public administration and social services,11887,1.20
+1990-91,1991,Public administration and social services,14350,1.31
+1995-96,1996,Public administration and social services,19849,1.70
+2000-01,2001,Public administration and social services,19447,1.56
+2005-06,2006,Public administration and social services,21986,1.48
+2012-13,2013,Public administration and social services,31950,1.74
+2013-14,2014,Public administration and social services,33483,1.79
+2014-15,2015,Public administration and social services,34364,1.81
+2015-16,2016,Public administration and social services,34433,1.79
+2016-17,2017,Public administration and social services,35461,1.81
+2017-18,2018,Public administration and social services,35637,1.80
+2018-19,2019,Public administration and social services,35104,1.74
+2019-20,2020,Public administration and social services,34352,1.69
+2020-21,2021,Public administration and social services,34817,1.68
+2021-22,2022,Public administration and social services,33429,1.66
+1970-71,1971,Social sciences and history,155324,18.50
+1975-76,1976,Social sciences and history,126396,13.65
+1980-81,1981,Social sciences and history,100513,10.75
+1985-86,1986,Social sciences and history,93840,9.50
+1990-91,1991,Social sciences and history,125107,11.43
+1995-96,1996,Social sciences and history,126479,10.86
+2000-01,2001,Social sciences and history,128036,10.29
+2005-06,2006,Social sciences and history,161468,10.87
+2012-13,2013,Social sciences and history,177767,9.66
+2013-14,2014,Social sciences and history,173132,9.26
+2014-15,2015,Social sciences and history,166971,8.81
+2015-16,2016,Social sciences and history,161211,8.39
+2016-17,2017,Social sciences and history,159097,8.13
+2017-18,2018,Social sciences and history,159962,8.08
+2018-19,2019,Social sciences and history,160678,7.98
+2019-20,2020,Social sciences and history,161219,7.91
+2020-21,2021,Social sciences and history,160851,7.78
+2021-22,2022,Social sciences and history,151109,7.50
+1970-71,1971,Theology and religious vocations,3720,0.44
+1975-76,1976,Theology and religious vocations,5490,0.59
+1980-81,1981,Theology and religious vocations,5808,0.62
+1985-86,1986,Theology and religious vocations,5510,0.56
+1990-91,1991,Theology and religious vocations,4799,0.44
+1995-96,1996,Theology and religious vocations,4933,0.42
+2000-01,2001,Theology and religious vocations,6220,0.50
+2005-06,2006,Theology and religious vocations,7687,0.52
+2012-13,2013,Theology and religious vocations,7839,0.43
+2013-14,2014,Theology and religious vocations,7865,0.42
+2014-15,2015,Theology and religious vocations,7859,0.41
+2015-16,2016,Theology and religious vocations,7826,0.41
+2016-17,2017,Theology and religious vocations,7489,0.38
+2017-18,2018,Theology and religious vocations,7252,0.37
+2018-19,2019,Theology and religious vocations,7061,0.35
+2019-20,2020,Theology and religious vocations,6855,0.34
+2020-21,2021,Theology and religious vocations,6735,0.33
+2021-22,2022,Theology and religious vocations,6394,0.32
+1970-71,1971,Transportation and materials moving,0,0.00
+1975-76,1976,Transportation and materials moving,225,0.02
+1980-81,1981,Transportation and materials moving,263,0.03
+1985-86,1986,Transportation and materials moving,1838,0.19
+1990-91,1991,Transportation and materials moving,2622,0.24
+1995-96,1996,Transportation and materials moving,3561,0.31
+2000-01,2001,Transportation and materials moving,3748,0.30
+2005-06,2006,Transportation and materials moving,5349,0.36
+2012-13,2013,Transportation and materials moving,4661,0.25
+2013-14,2014,Transportation and materials moving,4588,0.25
+2014-15,2015,Transportation and materials moving,4730,0.25
+2015-16,2016,Transportation and materials moving,4531,0.24
+2016-17,2017,Transportation and materials moving,4708,0.24
+2017-18,2018,Transportation and materials moving,4924,0.25
+2018-19,2019,Transportation and materials moving,5051,0.25
+2019-20,2020,Transportation and materials moving,5251,0.26
+2020-21,2021,Transportation and materials moving,5993,0.29
+2021-22,2022,Transportation and materials moving,6540,0.32
+1970-71,1971,Visual and performing arts,30394,3.62
+1975-76,1976,Visual and performing arts,42138,4.55
+1980-81,1981,Visual and performing arts,40479,4.33
+1985-86,1986,Visual and performing arts,37241,3.77
+1990-91,1991,Visual and performing arts,42186,3.85
+1995-96,1996,Visual and performing arts,49296,4.23
+2000-01,2001,Visual and performing arts,61148,4.91
+2005-06,2006,Visual and performing arts,83292,5.61
+2012-13,2013,Visual and performing arts,97799,5.31
+2013-14,2014,Visual and performing arts,97414,5.21
+2014-15,2015,Visual and performing arts,95840,5.06
+2015-16,2016,Visual and performing arts,92979,4.84
+2016-17,2017,Visual and performing arts,91291,4.67
+2017-18,2018,Visual and performing arts,88507,4.47
+2018-19,2019,Visual and performing arts,89741,4.46
+2019-20,2020,Visual and performing arts,92299,4.53
+2020-21,2021,Visual and performing arts,90027,4.36
+2021-22,2022,Visual and performing arts,90241,4.48
+1970-71,1971,Total,839730,100.00
+1975-76,1976,Total,925746,100.00
+1980-81,1981,Total,935140,100.00
+1985-86,1986,Total,987823,100.00
+1990-91,1991,Total,1094538,100.00
+1995-96,1996,Total,1164792,100.00
+2000-01,2001,Total,1244171,100.00
+2005-06,2006,Total,1485104,100.00
+2012-13,2013,Total,1840381,100.00
+2013-14,2014,Total,1870150,100.00
+2014-15,2015,Total,1894969,100.00
+2015-16,2016,Total,1920750,100.00
+2016-17,2017,Total,1956114,100.00
+2017-18,2018,Total,1980665,100.00
+2018-19,2019,Total,2013086,100.00
+2019-20,2020,Total,2038682,100.00
+2020-21,2021,Total,2066463,100.00
+2021-22,2022,Total,2015035,100.00
