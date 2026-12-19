@@ -1,4 +1,4 @@
-How many bachelor's degrees US colleges awarded in each field of study, 1970-71 to 2021-22, from the National Center for Education Statistics. Education fell from one degree in five to one in 23; health rose from 3% to 13%, computer science from 0.3% to 5%; business is the largest field.
+Education fell from one US bachelor's degree in five to one in 23 between 1970-71 and 2021-22; health rose from 3% to 13% and computer science from 0.3% to 5%, and business is the largest field. This dataset gives how many bachelor's degrees US colleges awarded in each field of study each year, from the NCES.
 
 This is a frozen snapshot of the 2023 Digest of Education Statistics, retrieved on 19 December 2026 (see Upkeep).
 
