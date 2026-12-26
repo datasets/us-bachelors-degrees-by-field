@@ -150,6 +150,11 @@
                 "#7c3aed",
                 "#b91c1c"
               ]
+            },
+            "legend": {
+              "orient": "bottom",
+              "columns": 3,
+              "labelLimit": 300
             }
           },
           "tooltip": [
